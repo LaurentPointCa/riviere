@@ -14652,68 +14652,68 @@
     ]
   },
   {
-    "generated_at": "2026-12-20T12:03:59Z",
+    "generated_at": "2026-12-20T21:04:21Z",
     "anchor_date": "2026-12-20",
     "forecast": [
       {
         "day": 1,
         "date": "2026-12-21",
-        "flow_m3s": 1220.1,
-        "level_m": 20.029
+        "flow_m3s": 1205.9,
+        "level_m": 20.028
       },
       {
         "day": 2,
         "date": "2026-12-22",
-        "flow_m3s": 1184.6,
-        "level_m": 20.004
+        "flow_m3s": 1184.2,
+        "level_m": 19.997
       },
       {
         "day": 3,
         "date": "2026-12-23",
-        "flow_m3s": 1203.8,
-        "level_m": 19.997
+        "flow_m3s": 1197.6,
+        "level_m": 20.001
       },
       {
         "day": 4,
         "date": "2026-12-24",
-        "flow_m3s": 1199.6,
-        "level_m": 20.009
+        "flow_m3s": 1201.0,
+        "level_m": 20.01
       },
       {
         "day": 5,
         "date": "2026-12-25",
-        "flow_m3s": 1339.1,
-        "level_m": 20.176
+        "flow_m3s": 1328.3,
+        "level_m": 20.19
       },
       {
         "day": 6,
         "date": "2026-12-26",
-        "flow_m3s": 1434.2,
-        "level_m": 20.248
+        "flow_m3s": 1470.7,
+        "level_m": 20.306
       },
       {
         "day": 7,
         "date": "2026-12-27",
-        "flow_m3s": 1515.4,
-        "level_m": 20.23
+        "flow_m3s": 1526.9,
+        "level_m": 20.297
       },
       {
         "day": 8,
         "date": "2026-12-28",
-        "flow_m3s": 1382.0,
-        "level_m": 20.184
+        "flow_m3s": 1416.1,
+        "level_m": 20.264
       },
       {
         "day": 9,
         "date": "2026-12-29",
-        "flow_m3s": 1413.4,
-        "level_m": 20.2
+        "flow_m3s": 1578.3,
+        "level_m": 20.396
       },
       {
         "day": 10,
         "date": "2026-12-30",
-        "flow_m3s": 1409.6,
-        "level_m": 20.236
+        "flow_m3s": 1584.9,
+        "level_m": 20.471
       }
     ]
   }
