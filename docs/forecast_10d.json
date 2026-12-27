@@ -1,71 +1,71 @@
 {
-  "generated_at": "2026-12-27T04:15:25Z",
-  "anchor_date": "2026-12-26",
+  "generated_at": "2026-12-27T12:01:45Z",
+  "anchor_date": "2026-12-27",
   "flood_risk": {
     "concern": false,
     "near_flood": false,
-    "max_predicted_flow_m3s": 1741.1
+    "max_predicted_flow_m3s": 1661.5
   },
   "forecast": [
     {
       "day": 1,
-      "date": "2026-12-27",
-      "flow_m3s": 1741.1,
-      "level_m": 20.627
+      "date": "2026-12-28",
+      "flow_m3s": 1661.5,
+      "level_m": 20.525
     },
     {
       "day": 2,
-      "date": "2026-12-28",
-      "flow_m3s": 1733.3,
-      "level_m": 20.654
+      "date": "2026-12-29",
+      "flow_m3s": 1644.7,
+      "level_m": 20.492
     },
     {
       "day": 3,
-      "date": "2026-12-29",
-      "flow_m3s": 1649.2,
-      "level_m": 20.59
+      "date": "2026-12-30",
+      "flow_m3s": 1586.8,
+      "level_m": 20.443
     },
     {
       "day": 4,
-      "date": "2026-12-30",
-      "flow_m3s": 1619.8,
-      "level_m": 20.549
+      "date": "2026-12-31",
+      "flow_m3s": 1555.2,
+      "level_m": 20.408
     },
     {
       "day": 5,
-      "date": "2026-12-31",
-      "flow_m3s": 1675.1,
-      "level_m": 20.583
+      "date": "2027-01-01",
+      "flow_m3s": 1515.1,
+      "level_m": 20.345
     },
     {
       "day": 6,
-      "date": "2027-01-01",
-      "flow_m3s": 1585.6,
-      "level_m": 20.457
+      "date": "2027-01-02",
+      "flow_m3s": 1504.1,
+      "level_m": 20.316
     },
     {
       "day": 7,
-      "date": "2027-01-02",
-      "flow_m3s": 1516.4,
-      "level_m": 20.423
+      "date": "2027-01-03",
+      "flow_m3s": 1390.1,
+      "level_m": 20.332
     },
     {
       "day": 8,
-      "date": "2027-01-03",
-      "flow_m3s": 1488.5,
-      "level_m": 20.352
+      "date": "2027-01-04",
+      "flow_m3s": 1386.4,
+      "level_m": 20.28
     },
     {
       "day": 9,
-      "date": "2027-01-04",
-      "flow_m3s": 1426.6,
-      "level_m": 20.299
+      "date": "2027-01-05",
+      "flow_m3s": 1395.7,
+      "level_m": 20.242
     },
     {
       "day": 10,
-      "date": "2027-01-05",
-      "flow_m3s": 1365.1,
-      "level_m": 20.25
+      "date": "2027-01-06",
+      "flow_m3s": 1340.0,
+      "level_m": 20.245
     }
   ]
 }
