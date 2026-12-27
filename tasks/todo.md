@@ -150,6 +150,9 @@ analysis in memory/project_flood_detection_reorientation.md.
 
 ## Completed
 
+- [x] Stale git lock cleanup in `scripts/daily_forecast.sh` (2026-12-26)
+- [x] Stale forecast alert: `scripts/check_stale.sh`, run by a LaunchAgent on the Mac, not the VM
+
 - [x] Weather forecast features extended to t+10 (ext10) — promoted to production
 - [x] Walk-forward CV infrastructure (model.py `walk_forward_cv()`)
 - [x] Hyperparameter tuning with 5-fold CV (tune_hyperparams.py) — evaluated, not promoted

@@ -2,6 +2,12 @@
 set -e
 cd ~/riviere
 
+# Remove git lock files left behind by a crashed git process: a stale HEAD.lock
+# blocked every run on 2026-12-25/26. Only when no git process is running.
+if ! pgrep -x git >/dev/null; then
+    find .git -name '*.lock' -type f -mmin +10 -print -delete
+fi
+
 echo "=== $(date) ==="
 
 # Refresh CEHQ historical files (043301 flow/level, 043108 upstream level)
