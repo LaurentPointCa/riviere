@@ -1,41 +1,41 @@
 {
-  "generated_at": "2026-12-27T21:01:51Z",
-  "anchor_date": "2026-12-27",
+  "generated_at": "2026-12-28T12:01:19Z",
+  "anchor_date": "2026-12-28",
   "flood_risk": {
     "concern": false,
     "near_flood": false,
-    "max_predicted_flow_m3s": 1651.7
+    "max_predicted_flow_m3s": 1616.8
   },
   "forecast": [
     {
       "day": 1,
-      "date": "2026-12-28",
-      "flow_m3s": 1651.7,
-      "level_m": 20.555
+      "date": "2026-12-29",
+      "flow_m3s": 1585.3,
+      "level_m": 20.455
     },
     {
       "day": 2,
-      "date": "2026-12-29",
-      "flow_m3s": 1614.3,
-      "level_m": 20.534
+      "date": "2026-12-30",
+      "flow_m3s": 1616.8,
+      "level_m": 20.503
     },
     {
       "day": 3,
-      "date": "2026-12-30",
-      "flow_m3s": 1602.7,
-      "level_m": 20.454
+      "date": "2026-12-31",
+      "flow_m3s": 1556.6,
+      "level_m": 20.415
     },
     {
       "day": 4,
-      "date": "2026-12-31",
-      "flow_m3s": 1573.3,
-      "level_m": 20.448
+      "date": "2027-01-01",
+      "flow_m3s": 1508.1,
+      "level_m": 20.334
     },
     {
       "day": 5,
-      "date": "2027-01-01",
-      "flow_m3s": 1524.4,
-      "level_m": 20.369
+      "date": "2027-01-02",
+      "flow_m3s": 1483.2,
+      "level_m": 20.287
     }
   ]
 }
