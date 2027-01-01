@@ -9432,38 +9432,38 @@
     ]
   },
   {
-    "generated_at": "2027-01-01T12:02:48Z",
+    "generated_at": "2027-01-01T21:02:21Z",
     "anchor_date": "2027-01-01",
     "forecast": [
       {
         "day": 1,
         "date": "2027-01-02",
-        "flow_m3s": 1391.7,
-        "level_m": 20.254
+        "flow_m3s": 1364.5,
+        "level_m": 20.218
       },
       {
         "day": 2,
         "date": "2027-01-03",
-        "flow_m3s": 1335.8,
-        "level_m": 20.157
+        "flow_m3s": 1319.7,
+        "level_m": 20.141
       },
       {
         "day": 3,
         "date": "2027-01-04",
-        "flow_m3s": 1317.3,
-        "level_m": 20.148
+        "flow_m3s": 1309.9,
+        "level_m": 20.132
       },
       {
         "day": 4,
         "date": "2027-01-05",
-        "flow_m3s": 1302.9,
-        "level_m": 20.089
+        "flow_m3s": 1292.7,
+        "level_m": 20.088
       },
       {
         "day": 5,
         "date": "2027-01-06",
-        "flow_m3s": 1273.0,
-        "level_m": 20.097
+        "flow_m3s": 1282.4,
+        "level_m": 20.11
       }
     ]
   }
